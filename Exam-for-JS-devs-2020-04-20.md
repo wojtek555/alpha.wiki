@@ -9,4 +9,4 @@ Create a JS client side browser web application (SPA) in a public repository, at
 
 Time for task: 24 hours.
 
-Technologies: any. You can use any JS framework, any CSS framework, and any third party packages. You can also use just plain JS, CSS and HTML.
+Technologies: any. You can use any JS framework, any CSS framework, and any third party libraries. You can also use just plain JS, CSS and HTML.
